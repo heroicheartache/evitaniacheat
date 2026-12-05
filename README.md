@@ -2,7 +2,7 @@
 
 External Dear ImGui overlay for **Evitania Online** (Unity `6000.5.8f1`, IL2CPP, x64).
 
-![Evitania](../evitania.png)
+![Evitania](asset/evitania.png)
 
 ## Features
 
